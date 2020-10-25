@@ -1,5 +1,8 @@
+# Componentes y Librerias Angular
+1. Para activar todas las librerías y el Framework de Angular en la terminal vamos a ejecutar el siguiente comando:<br>
+   1.1 **npm install**<br>
 # Paginacion
-1. Para poder activar la utilidad de Paginacion en los formularios que muestren toda la informacion de una tabla debemos instalar el componente de Paginacion<br>
+1. Para poder activar la utilidad de Paginación en los formularios que muestren toda la información de una tabla debemos instalar el componente de Paginacion<br>
 2. En la Terminal de Visual Studio Code escribir el siguiente comando<br>
   2.1.  **npm install ngx-pagination**
 
