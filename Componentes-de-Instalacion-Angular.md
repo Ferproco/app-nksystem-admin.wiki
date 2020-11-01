@@ -15,5 +15,5 @@
 # Fechas
 1. Activacion de la utilidad de Fecha en proyectos Angular<br>
 2. En la terminal de Visual Studio Code escribir los siguientes comando<br>
-  2.1   **ng add ngx-bootstrap  --component datepicker** <br>
+  2.1   **ng add ngx-bootstrap** <br>
 
