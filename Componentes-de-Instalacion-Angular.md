@@ -12,8 +12,8 @@
   2.1   **npm install ngx-toastr --save** <br>
   2.2   **npm install @angular/animations --save**
 
-# Fechas
+# Para los componentes Fecha - Modal (Angular Material)
 1. Activacion de la utilidad de Fecha en proyectos Angular<br>
 2. En la terminal de Visual Studio Code escribir los siguientes comando<br>
-  2.1   **ng add ngx-bootstrap** <br>
+  2.1   **ng add @angular/material** <br>
 
