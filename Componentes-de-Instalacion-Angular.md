@@ -17,3 +17,8 @@
 2. En la terminal de Visual Studio Code escribir los siguientes comando<br>
   2.1   **ng add @angular/material** <br>
 
+# Para los componentes de Graficos Usaremos lo siguiente
+1. npm install @swimlane/ngx-charts --save<br>
+2. npm install @angular/cdk --save<br>
+ 
+
